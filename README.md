@@ -74,3 +74,81 @@
 ## 📄 Лицензия
 
 Использование данного программного обеспечения регулируется файлом [LICENSE](LICENSE). Коммерческое использование и удаление упоминаний автора строго запрещены без письменного разрешения правообладателя.
+
+# 📅 Planer Bot — Minimalist Task Planner & Notes in Telegram
+
+A fast, clean, and clutter-free task planner built directly inside Telegram. Powered by an asynchronous **Python (aiogram 3 + SQLAlchemy)** stack featuring a **Single-Screen UI** and interactive in-message buttons (**Rich Messages / Bot API 10.3+**).
+
+---
+
+## ✨ Key Features
+
+* **Single-Screen UI:** Zero chat clutter. All navigation, tab switching, and task completions happen inside a single dynamically updated message.
+* **4 Planning Horizons:** Organize your goals across **Day**, **Week**, **Month**, and **Year**.
+* **Zero-Click Instant Input:**
+  * Plain text message — adds a task for **Today**.
+  * `# text` — adds a task for the **Week**.
+  * `@ text` — adds a task for the **Month**.
+  * `? text` — saves an instant **Note**.
+* **Smart Daily Digests:** Automated morning briefings (`09:00`) and evening summaries (`21:00`) tailored to each user's timezone.
+* **Monetization-Ready Architecture:** Built-in Free/PRO tier limits, restricted premium sections, and modular structure ready for payment integration.
+
+---
+
+## 🛠 Tech Stack
+
+* **Language:** Python 3.11+
+* **Bot Framework:** aiogram 3.x (Rich Messages support)
+* **Database:** SQLAlchemy 2.0 (Async) + aiosqlite (PostgreSQL-ready)
+* **Background Jobs:** APScheduler
+
+---
+
+## 🚀 Quick Start
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com
+   cd planer-bot
+   ```
+
+2. **Create and activate a virtual environment:**
+   ```bash
+   python -m venv .venv
+   # Windows:
+   .venv\Scripts\activate
+   # Linux/macOS:
+   source .venv/bin/activate
+   ```
+
+3. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Configure environment variables:**
+   Create a `.env` file in the root directory and add your bot token (and optional proxy):
+   ```env
+   BOT_TOKEN=your_bot_token_here
+   # PROXY_URL=socks5://127.0.0.1:10808
+   ```
+
+5. **Run the bot:**
+   ```bash
+   python main.py
+   ```
+
+---
+
+## 💼 Commercial License & Purchase
+
+This software is a commercial product. To purchase the full source code, obtain a commercial license, or request custom development, please contact the author:
+* **Author:** [Your Name / @username]
+* **Telegram:** [Your Telegram Link]
+
+---
+
+## 📄 License
+
+This project is licensed under the terms specified in the [LICENSE](LICENSE) file. Commercial use, resale, and removal of author attribution are strictly prohibited without prior written permission.
+****
