@@ -1,3 +1,6 @@
+![Баннер Planer Bot](assets/desc pic.png)
+
+
 # 📅 Planer Bot — Минималистичный таск-трекер и заметки в Telegram
 
 Современный, быстрый и не перегруженный планировщик задач прямо внутри Telegram. Построен на асинхронном стеке **Python (aiogram 3 + SQLAlchemy)** с использованием интерфейса **Single-Screen UI** и интерактивных кнопок внутри сообщений (**Rich Messages / Bot API 10.3+**).
