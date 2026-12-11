@@ -143,8 +143,8 @@ A fast, clean, and clutter-free task planner built directly inside Telegram. Pow
 ## 💼 Commercial License & Purchase
 
 This software is a commercial product. To purchase the full source code, obtain a commercial license, or request custom development, please contact the author:
-* **Author:** [Your Name / @username]
-* **Telegram:** [Your Telegram Link]
+* **Author:** [Гурулев Андрей / tg. @antbled]
+* **Telegram:** [t.me/antbledby]
 
 ---
 
