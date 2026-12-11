@@ -7,9 +7,9 @@
 
 | Главный экран планера | Заметки и настройки |
 | :---: | :---: |
-| <img src="assets/plan.png" width="280">  | <img src="assets/plandelete.png" width="280"> |
-| <img src="assets/notes.png" width="280"> | <img src="assets/newnotes.png" width="280">  |
-|                                          | <img src="assets/settings.png" width="280">      |
+| <img src="assets/plan.png" width="280">      | <img src="assets/notes.png" width="280">     |
+| <img src="assets/plandelete.png" width="280">| <img src="assets/newnotes.png" width="280">  |
+|                                              | <img src="assets/settings.png" width="280">  |
 
 ---
 
