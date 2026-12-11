@@ -1,0 +1,14 @@
+# Зависимости и сборки
+node_modules/
+dist/
+build/
+
+# Секреты и окружение
+.env
+*.venv/
+
+# Логи и системный мусор
+*.log
+.DS_Store
+__pycache__/
+.db
