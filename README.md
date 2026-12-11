@@ -5,7 +5,11 @@
 
 Современный, быстрый и не перегруженный планировщик задач прямо внутри Telegram. Построен на асинхронном стеке **Python (aiogram 3 + SQLAlchemy)** с использованием интерфейса **Single-Screen UI** и интерактивных кнопок внутри сообщений (**Rich Messages / Bot API 10.3+**).
 
-![Сообщение бота](assets/plan.png) ![Сообщение бота](assets/plandelent.png) ![Сообщение бота](assets/settings.png) ![Сообщение бота](assets/notes.png) ![Сообщение бота](assets/newnotes.png)
+| Главный экран планера | Заметки и настройки |
+| :---: | :---: |
+| <img src="assets/plan.png" width="280"> | <img src="assets/plandelete.png" width="280"> |
+| <img src="assets/notes.png" width="280"> | <img src="assets/newnotes.png" width="280"> |
+| <img src="assets/settings" width="280"> | 
 
 ---
 
